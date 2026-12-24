@@ -9,6 +9,8 @@
 
 ![demo](docs/images/demo.gif)
 
+**切り替えの仕組み (2ファイル認証) と使い方の図は紹介ページに: [kenimoto.dev/ja/products/claude-shift/](https://kenimoto.dev/ja/products/claude-shift/?utm_source=github&utm_medium=readme&utm_campaign=claude-shift)**
+
 ## なぜ作ったか
 
 個人の Max と仕事の Team など、複数の Claude Code アカウントを使い分けようとすると 2 つの壁に当たります。
@@ -222,7 +224,7 @@ npm run test:e2e
 
 - Claude Code の長時間セッション運用向けに作った小さいツール群のひとつ。姉妹に [compact-ops](https://github.com/kenimo49/compact-ops) (`/compact` を挟んでもセッションが壊れないようにする plugin) と [hook-chain-lens](https://github.com/kenimo49/hook-chain-lens) (user / project / plugin scope の hook マージ後を可視化する CLI)、まとめ先は [kenimoto Claude Code Kit](https://github.com/kenimo49#kenimoto-claude-code-kit)
 - 解説記事: [複数アカウントで気づいた Claude Code の2ファイル認証 (kenimoto.dev/ja)](https://kenimoto.dev/ja/blog/claude-code-two-file-auth-multi-account/)
-- プロダクト LP: [kenimoto.dev/products/claude-shift/](https://kenimoto.dev/products/claude-shift/) (EN / JA / PT / ES)
+- プロダクト LP: [kenimoto.dev/ja/products/claude-shift/](https://kenimoto.dev/ja/products/claude-shift/?utm_source=github&utm_medium=readme&utm_campaign=claude-shift) (EN / JA / PT / ES)
 
 ## License
 
